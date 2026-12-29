@@ -9,4 +9,4 @@ My WRITER work is in private repositories. The projects here come from my resear
 - **[Elicited Linguistic Data Wrangler](https://github.com/rgriscom/Elicited-Linguistic-Data-Wrangler)**: turns elicited language data into time-aligned annotations
 - **[LingMetaX](https://github.com/rgriscom/LingMetaX)**: converts linguistic metadata from CSV to Lameta XML
 
-[Website](https://richardtgriscom.wordpress.com/) · [LinkedIn](https://www.linkedin.com/in/richard-tommy-griscom-53352b218) · [ORCID](https://orcid.org/0000-0003-2150-7065)
+[Website](https://tommygriscom.com/) · [LinkedIn](https://www.linkedin.com/in/richard-tommy-griscom-53352b218) · [ORCID](https://orcid.org/0000-0003-2150-7065)
